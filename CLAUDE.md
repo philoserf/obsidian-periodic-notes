@@ -8,6 +8,8 @@ Obsidian plugin to create and manage daily, weekly, monthly, and yearly notes. B
 
 ## Architecture
 
+Read [docs/adr/](docs/adr/) before proposing architectural changes. Follow the existing convention for new records, using the next four-digit number and linking replacements both ways.
+
 ### Build System
 
 - **Output**: `./main.js` (CommonJS format). Gitignored build output: `bun run build` ends with `deploy.ts`, which copies `main.js`, `manifest.json` and `styles.css` to `OBSIDIAN_DEPLOY_DEST` from `.env.local`, or does nothing when it is unset. A release attaches a fresh build. Tracked until 2026-10-28 (#307 untracked it, #327 restored it to match the template's CI, which is gone)
