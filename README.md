@@ -9,7 +9,7 @@ Create and manage daily, weekly, monthly, and yearly notes in [Obsidian](https:/
 This is personal tooling, not a general-purpose plugin. It is opinionated in ways that only make sense for one person's workflow:
 
 - **Single user.** The only known installation is the maintainer's. Breaking changes ship without migration paths (see `CHANGELOG.md` — 1.3.0 removed the quick switcher and NLDates dependency, 2.0.0 dropped quarter granularity, openAtStartup, legacy migrations, and reset existing settings to defaults).
-- **Fork, not upstream.** This diverged from `liamcain/obsidian-periodic-notes` and is not a drop-in replacement. Settings, features, and internal structure have all changed.
+- **Fork, not upstream.** This diverged from `liamcain/obsidian-periodic-notes` and is not a drop-in replacement. Settings, features, and internal structure have all changed. The [architectural decisions](docs/adr/) explain how the fork evolved.
 - **Svelte 5 + Vite.** The calendar sidebar uses Svelte 5 runes. The rest of the plugin uses native Obsidian APIs. There is no compatibility layer for older Obsidian versions.
 - **No issue triage for feature requests.** Bugs are welcome; feature requests from other users will almost always be closed as out-of-scope.
 
